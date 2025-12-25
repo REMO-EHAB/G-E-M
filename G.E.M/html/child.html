@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>GEM – مغامرة الطفل</title>
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../css/child.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="child-body">
+
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" data-game-target="official-booking">
+                <i class="fas fa-ticket-alt"></i> حجز التذاكر
+             </button>
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" onclick="location.href='str.html'">العودة لاختيار الشخصيات</button>
+        </div>
+        
+    </header>
+
+    <!-- ================= PAGE TITLE ================= -->
+    <section class="title-section">
+        <h2 class="child-title">🌟 أهلاً بك أيها المغامر الصغير!</h2>
+        <p class="child-subtext">ابدأ رحلتك الممتعة داخل المتحف المصري الكبير</p>
+    </section>
+
+    <!-- ================= CHILD CONTENT ================= -->
+    <section class="child-content">
+
+        <div class="child-card">
+            <img src="../img/advent.jpg" class="child-img">
+            <h3 class="child-card-title">مغامرات داخل المتحف</h3>
+            <p class="child-card-desc">اكتشف أسرار الفراعنة وتعلم بطريقة ممتعة ومليئة بالألوان!</p>
+            <button class="child-btn card-link-btn" data-link-target="adventure-link">هيا نبدأ المغامرة!</button>
+        </div>
+    
+        <div class="child-card">
+            <img src="../img/learn.png" class="child-img">
+            <h3 class="child-card-title">تعلم واكتشف</h3>
+            <p class="child-card-desc">تعرف على التماثيل والآثار بشكل مُبسط يناسب عمرك.</p>
+            <button class="child-btn card-link-btn" data-link-target="lessons-link">ابدأ التعلم</button>
+        </div>
+    
+        <div class="child-card">
+            <img src="../img/activity.webp" class="child-img">
+            <h3 class="child-card-title">التجارب والأنشطة</h3>
+            <p class="child-card-desc">ارسم – لون – اطلق خيالك!عيش خيالك في اللعب والابداع</p>
+            <button class="child-btn card-link-btn" data-link-target="activities-link">ابدأ اللعب</button>
+        </div>
+    
+        <div class="child-card discovery-card">
+            <img src="../img/kidmus.webp" class="child-img">
+            <i class="fas fa-cubes activity-icon" style="color: var(--sand-accent);"></i>
+            <h3 class="child-card-title">متحف الطفل 🧒</h3>
+            <p class="child-card-desc">تعرف على قاعة المغامرات التي صُممت  لك داخل المتحف الكبير!</p>
+            <button class="child-btn open-modal-btn" data-modal-target="child-museum">اكتشف القاعة</button>        </div>
+    
+    </section>
+    <div id="info-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+    <!-- ================= FOOTER ================= -->
+    <footer class="main-footer">
+        <p id="footer-text">© 2025 GEM Project – بوابتك إلى الماضي العظيم</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="../js/child.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,273 @@
+/* ================= GLOBAL RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= COLORS & FONTS ================= */
+:root {
+    --gold: #f5d98b;
+    /* الذهب اللامع */
+    --light-gold: #ffe9b3;
+    /* ذهبي فاتح / رملي */
+    --dark: #0b0b0b;
+    /* أسود عميق للخلفية */
+    --bg: #111;
+    /* خلفية الهيكل */
+    --sand-accent: #c2a67d;
+    /* لون رملي أو برونزي للتفاصيل */
+    --error-color: #E74C3C;
+    /* أحمر للخطأ */
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    background-color: var(--bg);
+    color: var(--gold);
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* ================= HEADER & NAVIGATION ================= */
+.main-header {
+    width: 100%;
+    padding: 15px 35px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#hero-logo {
+    width: 65px;
+    height: auto;
+    filter: drop-shadow(0 0 8px rgba(245, 217, 139, 0.4));
+}
+
+.site-title {
+    font-family: 'Papyrus', fantasy;
+    color: var(--gold);
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    margin: 0;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: rgba(245, 217, 139, 0.15);
+    color: var(--light-gold);
+    border: 1px solid rgba(245, 217, 139, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.nav-btn.active {
+    background: var(--gold);
+    color: #000;
+}
+
+/* ================= TITLE & HERO SECTION ================= */
+.activities-main {
+    padding-top: 150px;
+    padding-bottom: 30px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.child-title {
+    font-size: 34px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 12px rgba(245, 217, 139, 0.7);
+    color: var(--light-gold);
+}
+
+.child-subtext {
+    font-size: 18px;
+    color: var(--sand-accent);
+}
+
+/* ================= ACTIVITY CARDS ================= */
+.activities-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.activity-card {
+    background: #121212;
+    border: 1px solid rgba(245, 217, 139, 0.25);
+    border-radius: 14px;
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(245, 217, 139, 0.12);
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(245, 217, 139, 0.35);
+}
+
+.activity-icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(245, 217, 139, 0.7);
+}
+
+.child-card-title {
+    font-size: 22px;
+    color: var(--light-gold);
+    margin-bottom: 10px;
+}
+
+.child-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: var(--gold);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+/* ================= GAME PLAY AREA STYLES ================= */
+
+.activity-zone {
+    background: #1a1a1a;
+    border: 3px solid var(--gold);
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 40px;
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 0 25px rgba(245, 217, 139, 0.4);
+}
+
+#game-content {
+    width: 100%;
+    padding: 20px;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+    max-width: 400px;
+}
+
+.memory-card {
+    width: 80px;
+    height: 100px;
+    background: var(--sand-accent);
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: var(--dark);
+    font-weight: bold;
+    transition: transform 0.3s ease, background 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    user-select: none;
+}
+
+.memory-card.flipped,
+.memory-card.matched {
+    background: var(--light-gold);
+    color: #000;
+}
+
+#stop-game-btn {
+    background: var(--error-color);
+    color: white;
+    font-size: 18px;
+    padding: 10px 25px;
+    border: none;
+    margin-top: 30px;
+}
+
+/* ================= FOOTER ================= */
+.main-footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.4);
+    border-top: 1px solid rgba(245, 217, 139, 0.2);
+    color: var(--light-gold);
+    font-size: 16px;
+    text-align: center;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 20px;
+    }
+
+    .activities-main {
+        padding-top: 150px;
+    }
+
+    .activity-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    /* Responsive for Game Area */
+    .memory-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .memory-card {
+        width: 70px;
+        height: 90px;
+        font-size: 24px;
+    }
+}
+
+/* ================= فئة الإخفاء الضرورية ================= */
+.hidden {
+    display: none !important;
+}

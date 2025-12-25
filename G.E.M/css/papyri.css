@@ -1,0 +1,188 @@
+/* ================= إعدادات الخطوط العامة ================= */
+:root {
+    --gold: #f5d98b;
+    /* الذهب اللامع */
+    --light-gold: #ffe9b3;
+    /* ذهبي فاتح / رملي */
+    --dark: #0b0b0b;
+    /* أسود عميق للخلفية */
+    --bg: #111;
+    /* خلفية الهيكل */
+    --sand-accent: #c2a67d;
+    /* لون رملي أو برونزي للتفاصيل */
+    --error-color: #E74C3C;
+    /* أحمر للخطأ */
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif !important;
+    /* ضمان تطبيق الخط على كل شيء */
+}
+
+body {
+    background: #1a1510;
+    color: #f5d98b;
+    overflow-x: hidden;
+    direction: rtl;
+}
+
+/* ================= الهيدر المثبت (Fixed Header) ================= */
+
+/* ================= HEADER & NAVIGATION ================= */
+.main-header {
+    width: 100%;
+    padding: 15px 35px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#hero-logo {
+    width: 65px;
+    height: auto;
+    filter: drop-shadow(0 0 8px rgba(245, 217, 139, 0.4));
+}
+
+.site-title {
+    font-family: 'Papyrus', fantasy !important;
+    color: var(--gold);
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    margin: 0;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: rgba(245, 217, 139, 0.15);
+    color: var(--light-gold);
+    border: 1px solid rgba(245, 217, 139, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.nav-btn.active {
+    background: var(--gold);
+    color: #000;
+}
+
+
+/* ================= محتوى الصفحة الرئيسي ================= */
+.papyri-container {
+    padding-top: 130px;
+    /* لإعطاء مساحة للهيدر المثبت */
+    text-align: center;
+}
+
+.papyri-scroll {
+    background: #e4c59e;
+    width: 85%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.2), 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-left: 10px solid #c2a67d;
+    border-right: 10px solid #c2a67d;
+}
+
+.puzzle-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.drop-zone {
+    width: 110px;
+    height: 130px;
+    background: rgba(0, 0, 0, 0.05);
+    border: 2px dashed #3d2b1f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+}
+
+/* ================= أزرار السحب (Drag Items) ================= */
+.options-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.label {
+    font-size: 15px;
+    color: #1a1510;
+}
+
+.drag-item {
+    padding: 15px 30px;
+    background: #f5d98b;
+    color: #000;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 18px;
+    cursor: grab;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    /* خلفية سوداء شفافة */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    /* أعلى قيمة ممكنة عشان تظهر فوق الهيدر */
+}
+
+.hidden {
+    display: none !important;
+    /* إخفاء العنصر */
+}
+
+.modal-content {
+    background: #e4c59e;
+    /* لون البردية */
+    padding: 40px;
+    border-radius: 15px;
+    border: 3px solid #3d2b1f;
+    text-align: center;
+    max-width: 400px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}

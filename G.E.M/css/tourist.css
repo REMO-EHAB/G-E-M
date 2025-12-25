@@ -1,0 +1,267 @@
+/* ================= GLOBAL RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= COLORS ================= */
+:root {
+    --gold: #f5d98b;
+    --light-gold: #ffe9b3;
+    --dark: #0d0d0d;
+    --sand: #c2a67d;
+}
+
+/* ================= BODY ================= */
+body#tourist-body {
+    font-family: "Cairo", sans-serif;
+    background-color: #111;
+    color: var(--gold);
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* ================= HEADER ================= */
+.main-header {
+    width: 100%;
+    padding: 15px 35px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+.site-title {
+    font-family: 'Papyrus', fantasy;
+    color: gold;
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    margin: 0;
+}
+
+/* Logo + Title */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#hero-logo {
+    width: 65px;
+    height: auto;
+    filter: drop-shadow(0 0 8px rgba(245, 217, 139, 0.4));
+}
+
+.site-title {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* ================= NAV BUTTONS ================= */
+.nav-buttons {
+
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: rgba(245, 217, 139, 0.15);
+    color: var(--light-gold);
+    border: 1px solid rgba(245, 217, 139, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.nav-btn:hover {
+    background: rgba(245, 217, 139, 0.35);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(245, 217, 139, 0.3);
+}
+
+/* Highlight active page */
+.nav-btn.active {
+    background: var(--gold);
+    color: #000;
+    box-shadow: 0 0 15px rgba(245, 217, 139, 0.6);
+}
+
+/* ================= PAGE TITLE ================= */
+.tourist-title-section {
+    padding-top: 140px;
+    text-align: center;
+}
+
+.tourist-title-section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 12px var(--gold);
+}
+
+.tourist-title-section p {
+    font-size: 18px;
+    color: var(--light-gold);
+}
+
+/* ================= TOURIST CARDS ================= */
+.tourist-cards-container {
+    margin-top: 40px;
+    padding: 20px;
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* بطاقة */
+.tourist-card {
+    background: rgba(0, 0, 0, 0.55);
+    width: 310px;
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid rgba(245, 217, 139, 0.25);
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.6);
+    transition: 0.3s ease;
+}
+
+.tourist-card img {
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+.tourist-card h3 {
+    font-size: 24px;
+    color: var(--light-gold);
+    margin-bottom: 10px;
+}
+
+.tourist-card p {
+    font-size: 16px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+/* زر البطاقة */
+.tourist-btn {
+    font-family: "Cairo", sans-serif;
+    font-weight: bold;
+    padding: 10px 20px;
+    background-color: var(--gold);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s ease;
+}
+
+.tourist-btn:hover {
+    background-color: var(--light-gold);
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(245, 217, 139, 0.45);
+}
+
+/* Hover على البطاقة */
+.tourist-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 22px var(--gold);
+}
+
+/* ================= FOOTER ================= */
+.tourist-footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    color: var(--light-gold);
+    background-color: rgba(0, 0, 0, 0.4);
+    border-top: 1px solid rgba(245, 217, 139, 0.25);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .tourist-cards-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .tourist-header {
+        padding: 10px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tourist-card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
+
+/* --- Modal Styles for Tourist Page --- */
+.hidden {
+    display: none !important;
+}
+
+.modal {
+    position: fixed;
+    z-index: 99999;
+    /* لضمان ظهوره فوق الهيدر */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    /* خلفية معتمة */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    /* لون متناسق مع تصميم السائح */
+    color: #f5d98b;
+    padding: 30px;
+    border: 2px solid #f5d98b;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 0 30px rgba(245, 217, 139, 0.4);
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    /* بما أن الاتجاه RTL */
+    color: #f5d98b;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    color: #fff;
+}

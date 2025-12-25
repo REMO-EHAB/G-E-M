@@ -1,0 +1,210 @@
+/* =========================================================
+   0) RESET & GLOBAL SETTINGS
+========================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body#gem-body-p2 {
+    font-family: "Cairo", sans-serif;
+    background-color: #0d0d0d;
+    color: #f5d98b;
+    overflow-x: hidden;
+}
+
+/* الهوية الأساسية */
+:root {
+    --gold: #f5d98b;
+    --light-gold: #ffe9b3;
+    --dark: #0d0d0d;
+    --sand: #c2a67d;
+}
+
+
+
+/* =========================================================
+   1) HEADER
+========================================================= */
+.main-header-p2 {
+    width: 100%;
+    height: 80px;
+    padding: 0 25px;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    border-bottom: 2px solid rgba(245, 217, 139, 0.3);
+}
+
+/* 3 أعمدة بنفس الحجم */
+.header-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+/* يمين */
+.header-section.right {
+    justify-content: flex-start;
+}
+
+/* النص */
+.header-section.center {
+    justify-content: center;
+}
+
+/* شمال */
+.header-section.left {
+    justify-content: flex-end;
+}
+
+.site-title {
+    font-family: 'Papyrus', fantasy;
+    color: gold;
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    margin: 0;
+}
+
+#hero-logo-p2 {
+    width: 70px;
+    height: auto;
+}
+
+button {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 20px;
+    background-color: var(--gold);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--light-gold);
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(245, 217, 139, 0.45);
+}
+
+/* =========================================================
+   2) TITLE SECTION
+========================================================= */
+.title-section {
+    padding-top: 130px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.role-title {
+    font-size: 32px;
+    color: var(--gold);
+    text-shadow: 0 0 10px rgba(245, 217, 139, 0.4);
+}
+
+.role-subtext {
+    margin-top: 10px;
+    font-size: 18px;
+    color: var(--sand);
+}
+
+
+
+/* =========================================================
+   3) ROLES SECTION
+========================================================= */
+.roles-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 20px 40px;
+    flex-wrap: wrap;
+}
+
+.role-card {
+    background: #111;
+    border: 1px solid rgba(245, 217, 139, 0.25);
+    border-radius: 12px;
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(245, 217, 139, 0.15);
+    transition: 0.3s;
+}
+
+.role-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(245, 217, 139, 0.35);
+}
+
+
+.role-img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 6px rgba(245, 217, 139, 0.4));
+}
+
+.role-name {
+    font-size: 22px;
+    color: var(--light-gold);
+    margin-bottom: 10px;
+}
+
+.role-desc {
+    font-size: 16px;
+    color: var(--sand);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+
+
+/* =========================================================
+   4) BUTTONS
+========================================================= */
+.choose-btn {
+    padding: 10px 25px;
+    background-color: var(--gold);
+    border: none;
+    color: #000;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.choose-btn:hover {
+    background-color: var(--light-gold);
+    transform: scale(1.06);
+}
+
+
+
+/* =========================================================
+   5) FOOTER
+========================================================= */
+.main-footer-p2 {
+    margin-top: 60px;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    background: #000;
+    border-top: 1px solid rgba(245, 217, 139, 0.25);
+}
+
+#footer-text-p2 {
+    color: var(--gold);
+    opacity: 0.85;
+    font-size: 16px;
+}

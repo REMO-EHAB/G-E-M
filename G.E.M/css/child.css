@@ -1,0 +1,241 @@
+/* ================= GLOBAL RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #f5d98b;
+    --light-gold: #ffe9b3;
+    --dark: #0b0b0b;
+    --bg: #111;
+}
+
+/* ================= BODY ================= */
+body#child-body {
+    font-family: "Cairo", sans-serif;
+    background-color: var(--bg);
+    color: var(--gold);
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* ================= HEADER ================= */
+.main-header {
+    width: 100%;
+    padding: 15px 35px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+.site-title {
+    font-family: 'Papyrus', fantasy;
+    color: gold;
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    margin: 0;
+}
+
+/* Logo + Title */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#hero-logo {
+    width: 65px;
+    height: auto;
+    filter: drop-shadow(0 0 8px rgba(245, 217, 139, 0.4));
+}
+
+.site-title {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* ================= NAV BUTTONS ================= */
+.nav-buttons {
+
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: rgba(245, 217, 139, 0.15);
+    color: var(--light-gold);
+    border: 1px solid rgba(245, 217, 139, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.nav-btn:hover {
+    background: rgba(245, 217, 139, 0.35);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(245, 217, 139, 0.3);
+}
+
+/* Highlight active page */
+.nav-btn.active {
+    background: var(--gold);
+    color: #000;
+    box-shadow: 0 0 15px rgba(245, 217, 139, 0.6);
+}
+
+/* ================= TITLE SECTION ================= */
+.title-section {
+    padding-top: 150px;
+    margin-bottom: 30px;
+}
+
+.child-title {
+    font-family: "Cairo", sans-serif;
+    font-size: 34px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 12px rgba(245, 217, 139, 0.7);
+}
+
+.child-subtext {
+    font-size: 18px;
+    color: var(--light-gold);
+}
+
+/* ================= CHILD CARDS ================= */
+.child-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.child-card {
+    background: #121212;
+    border: 1px solid rgba(245, 217, 139, 0.25);
+    border-radius: 14px;
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(245, 217, 139, 0.12);
+}
+
+.child-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(245, 217, 139, 0.35);
+}
+
+.child-img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 6px rgba(245, 217, 139, 0.4));
+}
+
+.child-card-title {
+    font-size: 22px;
+    color: var(--light-gold);
+    margin-bottom: 10px;
+}
+
+.child-card-desc {
+    font-size: 16px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+/* Buttons inside cards */
+.child-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: var(--gold);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.child-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px rgba(245, 217, 139, 0.35);
+}
+
+/* ================= FOOTER ================= */
+.main-footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.4);
+    border-top: 1px solid rgba(245, 217, 139, 0.2);
+    color: var(--light-gold);
+    font-size: 16px;
+    text-align: center;
+}
+
+/* الأنماط الضرورية لضمان ظهور الـ Modal */
+
+/* فئة الإخفاء المطلقة لـ JS */
+.hidden {
+    display: none !important;
+}
+
+.modal {
+    position: fixed;
+    /* تثبيت النافذة على الشاشة */
+    z-index: 10000;
+    /* لضمان الظهور فوق كل شيء */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    /* خلفية معتمة */
+    display: flex;
+    /* لمركزة المحتوى */
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    color: var(--light-gold);
+    padding: 30px;
+    border: 3px solid var(--gold);
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 0 30px rgba(245, 217, 139, 0.5);
+    text-align: right;
+    position: relative;
+}
+
+.close-btn {
+    /* تنسيق زر الإغلاق */
+    color: var(--gold);
+    float: left;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}

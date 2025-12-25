@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEM - فك رموز البرديات</title>
+    <link rel="stylesheet" href="../css/papyri.css">
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body id="papyri-body">
+
+
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" onclick="location.href='archaeologist.html'">صفحة المغامر</button> 
+        </div>
+    </header>
+    <main class="papyri-container">
+        <section class="puzzle-info">
+            <h1>📜 فك رموز البردية الملكية</h1>
+            <p>اسحب الكلمة المناسبة وضعها فوق الرمز الصحيح</p>
+        </section>
+
+        <div class="papyri-scroll">
+            <div class="papyrus-surface">
+                <div class="puzzle-grid">
+                    <div class="drop-zone" data-symbol="sun">☀️<div class="label">؟</div></div>
+                    <div class="drop-zone" data-symbol="water">💧<div class="label">؟</div></div>
+                    <div class="drop-zone" data-symbol="king">👑<div class="label">؟</div></div>
+                </div>
+            </div>
+        </div>
+        <div id="papyri-success" class="modal hidden">
+            <div class="modal-content">
+                <h2 style="color: #3d2b1f; margin-bottom: 15px;">📜 تمت الترجمة بنجاح!</h2>
+                <p style="color: #6e4f37; line-height: 1.6;">
+                    الرسالة المكتوبة هي: <br>
+                    <strong>"الملك القوي يشرق كالشمس فوق مياه النيل"</strong>
+                </p>
+                <button class="nav-btn" style="margin-top: 25px; background: #3d2b1f; color: #f5d98b; width: 100%;" onclick="location.reload()">ترجمة بردية أخرى</button>
+            </div>
+        </div>
+        <div class="options-container">
+            <div class="drag-item" draggable="true" data-match="king">ملك</div>
+            <div class="drag-item" draggable="true" data-match="sun">شمس</div>
+            <div class="drag-item" draggable="true" data-match="water">ماء</div>
+        </div>
+    </main>
+
+    <script src="../js/papyri.js"></script>
+</body>
+</html>

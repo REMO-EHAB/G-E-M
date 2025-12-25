@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEM - مختبر فحص الملك توت</title>
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link rel="stylesheet" href="../css/lab.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body id="lab-body">
+
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" onclick="location.href='archaeologist.html'">صفحة المغامر</button> 
+        </div>
+    </header>
+
+    <main class="lab-main">
+        <section class="artifact-display">
+            <div class="target-frame">
+                <img  src="../img/tut2.jpg" alt="قناع توت عنخ آمون" id="main-artifact">
+                <div class="scan-line" id="laser-line"></div>
+                <div class="target-corners"></div>
+            </div>
+            <h2 class="artifact-title">تحليل: قناع الموت الذهبي (توت عنخ آمون)</h2>
+            <p class="status-text">حالة النظام: <span id="lab-status" style="color: #f5d98b;">بانتظار اختيار الأداة</span></p>
+        </section>
+
+        <div class="lab-grid">
+            <div class="lab-card">
+                <div class="tech-icon">🔵</div>
+                <h3>الماسح الليزري</h3>
+                <p>قياس سماكة الذهب ووزن القناع الصافي.</p>
+                <button class="artifact-btn tech-btn" data-tech="scanner">تشغيل الماسح</button>
+            </div>
+
+            <div class="lab-card">
+                <div class="tech-icon">🔴</div>
+                <h3>أشعة X-Ray</h3>
+                <p>رؤية اللحام الداخلي والأسرار المخبأة.</p>
+                <button class="artifact-btn tech-btn" data-tech="xray">اختراق الطبقات</button>
+            </div>
+
+            <div class="lab-card">
+                <div class="tech-icon">🟢</div>
+                <h3>تحليل الأحجار</h3>
+                <p>فحص اللازورد والكوارتز المرصع بدقة.</p>
+                <button class="artifact-btn tech-btn" data-tech="stones">فحص الجواهر</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="info-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-content-area"></div>
+        </div>
+    </div>
+
+    <script src="../js/lab.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+/* =========================================
+   1. الإعدادات العامة
+   ========================================= */
+:root {
+    --gold: #f5d98b;
+    --dark-bg: #0a0a0a;
+    --card-bg: #161616;
+    /* لون خلفية الكارت */
+    --border: rgba(245, 217, 139, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* يضمن بقاء العناصر داخل حدودها */
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #fff;
+    direction: rtl;
+}
+
+/* ================= HEADER ================= */
+.main-header {
+    width: 100%;
+    padding: 15px 35px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+.site-title {
+    font-family: 'Papyrus', fantasy;
+    color: gold;
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    margin: 0;
+}
+
+/* Logo + Title */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#hero-logo {
+    width: 65px;
+    height: auto;
+    filter: drop-shadow(0 0 8px rgba(245, 217, 139, 0.4));
+}
+
+.site-title {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+
+/* ================= NAV BUTTONS ================= */
+.nav-buttons {
+
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: rgba(245, 217, 139, 0.15);
+    color: var(--light-gold);
+    border: 1px solid rgba(245, 217, 139, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.nav-btn:hover {
+    background: rgba(245, 217, 139, 0.35);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(245, 217, 139, 0.3);
+}
+
+/* Highlight active page */
+.nav-btn.active {
+    background: var(--gold);
+    color: #000;
+    box-shadow: 0 0 15px rgba(245, 217, 139, 0.6);
+}
+
+/* =========================================
+   2. شبكة القاعات (Galleries Grid)
+   ========================================= */
+#galleries-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px 5%;
+}
+
+/* =========================================
+   3. الكارت والإطار (The Card Frame)
+   ========================================= */
+.gallery-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    overflow: hidden;
+    /* يمنع أي عنصر داخلي من "الطيران" للخارج */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+/* حاوية الصورة - البرواز */
+/* 1. الإطار الموحد لجميع البطاقات */
+.card-img-holder {
+    width: 100%;
+    height: 250px;
+    /* ارتفاع ثابت ومريح للعين */
+    background-color: #000;
+    /* خلفية سوداء تملأ الفراغات الجانبية */
+
+    /* نظام تمركز صارم */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    /* يمنع خروج أي بكسل واحد خارج الإطار */
+    border-bottom: 2px solid rgba(245, 217, 139, 0.1);
+}
+
+/* 2. الصورة - العرض الكامل (Full Fit) */
+.gallery-img {
+    /* إلغاء أي عرض أو طول افتراضي قد يسبب الزووم */
+    width: auto !important;
+    height: auto !important;
+
+    /* منع الصورة من تجاوز حدود الإطار مهما كانت أبعادها */
+    max-width: 100% !important;
+    max-height: 100% !important;
+
+    /* الخاصية السحرية لعرض الصورة كاملة */
+    object-fit: contain !important;
+
+    /* تحسين جودة الصورة عند التصغير */
+    image-rendering: -webkit-optimize-contrast;
+}
+
+/* =========================================
+   4. النصوص داخل الكارت
+   ========================================= */
+.card-info {
+    padding: 20px;
+    text-align: center;
+    background: var(--card-bg);
+}
+
+.card-info h3 {
+    color: var(--gold);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    color: #bbb;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* =========================================
+   5. الخريطة الرئيسية (تعديل الـ Fit)
+   ========================================= */
+.map-container {
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    background: #000;
+}
+
+.museum-map {
+    width: 100%;
+    height: auto;
+    max-height: 60vh;
+    display: block;
+    object-fit: contain;
+    /* تظهر الخريطة كاملة دون زووم */
+}
+
+/* المودال */
+.modal-window {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-window.active {
+    display: flex;
+}
+
+/* =========================================
+   6. المودال المطور (Modal Design)
+   ========================================= */
+
+/* خلفية المودال (الغطاء) */
+.modal-window {
+    display: none;
+    /* مخفي افتراضياً */
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    /* تعتيم الخلفية */
+    backdrop-filter: blur(10px);
+    /* تأثير الزجاج الضبابي */
+    z-index: 10000;
+    /* أعلى من كل العناصر بما فيها الهيدر */
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+/* حالة التفعيل (يضاف بواسطة JavaScript) */
+.modal-window.active {
+    display: flex;
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* صندوق المحتوى */
+.modal-content {
+    background: #1a1a1a;
+    /* لون داكن فخم */
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+    padding: 40px;
+    box-shadow: 0 0 30px rgba(245, 217, 139, 0.15);
+    text-align: center;
+}
+
+/* زر الإغلاق (X) */
+.close-modal {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    /* بما أن الاتجاه RTL */
+    font-size: 2rem;
+    color: var(--gold);
+    cursor: pointer;
+    line-height: 1;
+    transition: 0.2s;
+}
+
+.close-modal:hover {
+    transform: rotate(90deg);
+    color: #fff;
+}
+
+/* تنسيق النصوص داخل المودال */
+#modal-loader h2 {
+    color: var(--gold);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(245, 217, 139, 0.2);
+    padding-bottom: 10px;
+}
+
+#modal-loader p {
+    color: #ddd;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+/* أنيميشن الدخول */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* منع التمرير عند فتح المودال (يضاف كلاس للـ body بالـ JS) */
+body.modal-open {
+    overflow: hidden;
+}
+
+/* ================= FOOTER ================= */
+.main-footer-p3 {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    color: var(--light-gold);
+    background-color: rgba(0, 0, 0, 0.4);
+    border-top: 1px solid rgba(245, 217, 139, 0.25);
+}

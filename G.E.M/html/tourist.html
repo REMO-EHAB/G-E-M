@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>GEM – Tourist Journey</title>
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/tourist.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="tourist-body">
+
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" data-game-target="official-booking">
+                <i class="fas fa-ticket-alt"></i> حجز التذاكر
+             </button>
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" onclick="location.href='str.html'">العودة لاختيار الشخصيات</button>
+        </div>
+        
+    </header>
+
+    <!-- ================= PAGE TITLE ================= -->
+    <section class="tourist-title-section">
+        <br>
+        <h2>مرحباً بك في جولة السائح داخل المتحف الكبير</h2>
+        <p>استكشف تاريخ مصر من منظور سريع وحديث وممتع</p>
+    </section>
+
+    <!-- ================= TOURIST CARDS ================= -->
+    <section class="tourist-cards-container">
+
+        <!-- بطاقة 1: جولة سريعة -->
+        <div class="tourist-card">
+            <img src="../img/tour.webp" alt="Tour Image">
+            <h3>جولة سريعة</h3>
+            <p>تعرف على أهم القطع الأثرية في دقائق مع شرح مبسط وواضح.</p>
+            <button class="tourist-btn" id="fast-tour-btn">ابدأ الجولة</button>
+        </div>
+
+        <!-- بطاقة 2: الخريطة التفاعلية -->
+        <div class="tourist-card">
+            <img src="../img/mapp.avif" alt="Map Image">
+            <h3>الخريطة التفاعلية</h3>
+            <p>استعرض خريطة المتحف وتعرف على أماكن المعروضات المهمة بسهولة.</p>
+            <button class="tourist-btn" id="map-btn"><a href="str.html"></a>عرض الخريطة </button>
+        </div>
+
+        <!-- بطاقة 3: مستكشف التاريخ -->
+        <div class="tourist-card">
+            <img src="../img/history.jpg" alt="History Image">
+            <h3>مستكشف التاريخ</h3>
+            <p>تحليل سريع لقصص القطع الأثرية الأشهر داخل المتحف.</p>
+            <button class="tourist-btn" id="history-btn">ابدأ الاستكشاف</button>
+        </div>
+
+    </section>
+    <div id="info-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+    <!-- ================= FOOTER ================= -->
+    <footer class="tourist-footer">
+        <p>© 2025 GEM Project – اكتشف الحضارة المصرية</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="../js/tourist.js"></script>
+
+</body>
+
+</html>

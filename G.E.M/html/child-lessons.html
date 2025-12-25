@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم واكتشف – حقائق سريعة</title>
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link rel="stylesheet" href="../css/child-lessons.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body id="child-lessons-body">
+
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" id="back-to-child-btn">العودة لصفحة المغامر</button> 
+        </div>
+    </header>
+
+    <main class="lessons-main">
+
+        <section class="title-section">
+            <h2 class="child-title">📜 كنوز المعرفة تنتظرك!</h2>
+            <p class="child-subtext">انقر على البطاقة لتقرأ حقيقة مدهشة عن كنوزنا القديمة.</p>
+        </section>
+
+        <section class="lessons-grid child-content">
+            
+            <div class="child-card lesson-card" data-lesson="sphinx">
+                <img src="../img/sphinx.jpg" class="child-img" alt="صورة أبو الهول">
+                <h3 class="child-card-title">أبو الهول الضخم</h3>
+                <p class="child-card-desc">تعرف على المخلوق الذي يجمع بين الإنسان والحيوان.</p>
+                <button class="child-btn read-btn">اقرأ الحقيقة</button>
+            </div>
+
+            <div class="child-card lesson-card" data-lesson="mummies">
+                <img src="../img/mummy.avif" class="child-img" alt="صورة مومياء">
+                <h3 class="child-card-title">سر التحنيط العجيب</h3>
+                <p class="child-card-desc">كيف حافظ المصريون على أجسادهم لمدة آلاف السنين؟</p>
+                <button class="child-btn read-btn">اقرأ الحقيقة</button>
+            </div>
+
+            <div class="child-card lesson-card" data-lesson="hieroglyphs">
+                <img src="../img/hieroglyphs.jpg" class="child-img" alt="صورة هيروغليفية">
+                <h3 class="child-card-title">لغة الصور الغريبة</h3>
+                <p class="child-card-desc">اكتشف كيف كان المصريون القدماء يكتبون قصصهم.</p>
+                <button class="child-btn read-btn">اقرأ الحقيقة</button>
+            </div>
+
+            <div class="child-card lesson-card" data-lesson="nile">
+                <img src="../img/nile.jpg" class="child-img" alt="صورة نهر النيل">
+                <h3 class="child-card-title">هدية النيل</h3>
+                <p class="child-card-desc">ما أهمية هذا النهر العظيم في بناء الحضارة؟</p>
+                <button class="child-btn read-btn">اقرأ الحقيقة</button>
+            </div>
+            
+        </section>
+        
+        <div id="lesson-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h3 id="modal-title"></h3>
+                <div id="modal-body">
+                    </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p id="footer-text">© 2025 GEM Project – بوابتك إلى الماضي العظيم</p>
+    </footer>
+
+    <script src="../js/lessoms.js"></script>
+
+</body>
+
+</html>

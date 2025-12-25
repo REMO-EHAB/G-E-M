@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ألعاب وأنشطة – GEM</title>
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link rel="stylesheet" href="../css/child-activities.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   
+</head>
+
+<body id="child-activities-body">
+
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" id="back-to-child-btn" onclick="location.href='child.html'">العودة لصفحة المغامر</button> 
+        </div>
+    </header>
+
+    <main class="activities-main title-section">
+
+        <section class="activities-hero">
+            <h2 class="child-title">🎮 وقت المرح والألعاب!</h2>
+            <p class="child-subtext">اختر لعبة وابدأ بتشغيل عقلك واكتشاف أسرار مصر القديمة.</p>
+        </section>
+
+        <section class="activities-grid child-content">
+    
+            <div class="child-card activity-card">
+                <i class="fas fa-brain activity-icon"></i>
+                <h3 class="child-card-title">لعبة الذاكرة الفرعونية</h3>
+                <p class="child-card-desc">اعثر على أزواج التماثيل المتشابهة في أقل وقت!</p>
+                <button class="child-btn start-game-btn" data-game-target="memory">ابدأ اللعبة</button>
+            </div>
+        
+            <div class="child-card activity-card">
+                <i class="fas fa-language activity-icon"></i>
+                <h3 class="child-card-title">مترجم الهيروغليفية</h3>
+                <p class="child-card-desc">اكتب اسمك بالعربي واكتشف رموزه الفرعونية القديمة.</p>
+                <button class="child-btn start-game-btn" data-game-target="hieroglyphs">ابدأ النشاط</button>
+            </div>
+        
+            <div class="child-card activity-card">
+                <i class="fas fa-question-circle activity-icon"></i>
+                <h3 class="child-card-title">من هذا الأثر؟</h3>
+                <p class="child-card-desc">اختبر معلوماتك عن كنوز المتحف... هل تعرفهم جميعاً؟</p>
+                <button class="child-btn start-game-btn" data-game-target="quiz">ابدأ المسابقة</button>
+            </div>
+        
+            <div class="child-card activity-card">
+                <i class="fas fa-boxes activity-icon"></i>
+                <h3 class="child-card-title">صنّف كنوز توت</h3>
+                <p class="child-card-desc">هل هذا سيف أم درع أم قلادة؟ ساعدنا في تصنيف الكنوز.</p>
+                <button class="child-btn start-game-btn" data-game-target="sort">ابدأ اللعبة</button>
+            </div>
+        </section>
+        
+        <section class="activity-zone hidden" id="game-container">
+            <h3 id="game-title" class="child-title" style="margin-bottom: 30px;"></h3>
+            <div id="game-content">
+                </div>
+            <button class="child-btn" id="stop-game-btn" style="margin-top: 30px;">العودة لاختيار الألعاب</button>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p id="footer-text">© 2025 GEM Project – بوابتك إلى الماضي العظيم</p>
+    </footer>
+
+    <script src="../js/activities.js"></script>
+
+</body>
+
+</html>

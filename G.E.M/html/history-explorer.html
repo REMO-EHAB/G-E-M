@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستكشف التاريخ – كنوز GEM</title>
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link rel="stylesheet" href="../css/history.css"> 
+    
+    </head>
+
+<body id="history-explorer-body">
+
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" onclick="location.href='tourist.html'">صفحة المغامر</button> 
+        </div>
+    </header>
+
+    <main class="activities-main title-section">
+
+        <section class="activities-hero">
+            <h2 class="child-title">🔎 مستكشف التاريخ: تحليل قصص آثر GEM</h2>
+            <p class="child-subtext">انطلق في تحليل سريع للقصص والأساطير خلف أهم القطع الأثرية في المتحف المصري الكبير.</p>
+        </section>
+
+        <section class="activities-grid explorer-grid">
+            
+            <div class="child-card explorer-card">
+                <img src="../img/smallkhofo.jpg" alt="تمثال خوفو الصغير" class="child-img artifact-img">
+                <h3 class="child-card-title">تمثال خوفو الصغير</h3>
+                <p class="child-card-desc">تحليل أهمية أصغر قطعة أثرية لملك عظيم (خوفو باني الهرم الأكبر) وقصتها الفريدة.</p>
+                <button class="child-btn explorer-info-btn" data-story="khufu">تحليل القصة</button>
+            </div>
+            
+            <div class="child-card explorer-card">
+                <img src="../img/tootcycle.jpg" alt="العجلات الحربية لتوت عنخ آمون" class="child-img artifact-img">
+                <h3 class="child-card-title">العجلات الحربية لتوت</h3>
+                <p class="child-card-desc">تحليل تقنيات صناعة العجلات الحربية القديمة ودورها في قوة الجيش المصري.</p>
+                <button class="child-btn explorer-info-btn" data-story="chariot">تحليل القصة</button>
+            </div>
+            
+            <div class="child-card explorer-card">
+                <img src="../img/tabbot.webp" alt="تابوت بتاح إم حات" class="child-img artifact-img">
+                <h3 class="child-card-title">تابوت الكاهن بتاح</h3>
+                <p class="child-card-desc">قصة هذا الكاهن الأهم في عصر الرعامسة وتفاصيل التابوت المصنوع من حجر الكوارتزيت.</p>
+                <button class="child-btn explorer-info-btn" data-story="ptah-imhat">تحليل القصة</button>
+            </div>
+
+            <div class="child-card explorer-card">
+                <img src="../img/yousef.jpg" alt="تماثيل يوسف حليم" class="child-img artifact-img">
+                <h3 class="child-card-title">تماثيل يوسف حليم</h3>
+                <p class="child-card-desc">قصة اكتشاف هذه التماثيل الثلاثة المذهلة التي تعتبر من روائع الدولة الحديثة.</p>
+                <button class="child-btn explorer-info-btn" data-story="yussef">تحليل القصة</button>
+            </div>
+            
+        </section>
+
+    </main>
+    
+    <div id="info-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="main-footer">
+        <p id="footer-text">© 2025 GEM Project – بوابتك إلى الماضي العظيم</p>
+    </footer>
+
+    <script src="../js/history-explorer.js"></script>
+
+</body>
+
+</html>

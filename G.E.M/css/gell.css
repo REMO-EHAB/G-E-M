@@ -1,0 +1,214 @@
+/* =========================================================
+0) RESET & GLOBALS
+========================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body#gem-body-p4 {
+    font-family: "Cairo", sans-serif;
+    background-color: #111; /* أسود داكن */
+    color: #f5d98b; /* ذهبي فاتح */
+    overflow-x: hidden;
+}
+
+/* ألوان الهوية */
+:root {
+    --gold: #f5d98b;
+    --dark: #0d0d0d;
+    --sand: #c2a67d;
+    --light-gold: #ffe9b3;
+}
+
+/* =========================================================
+1) HEADER
+========================================================= */
+.main-header-p4 {
+    width: 100%;
+    padding: 15px 40px;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+#hero-logo-p4 {
+    width: 70px;
+    height: auto;
+}
+
+.site-title-p4 {
+    font-size: 32px;
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    font-family: 'Papyrus', fantasy;
+}
+
+.back-btn {
+    padding: 8px 20px;
+    font-size: 16px;
+    background-color: var(--gold);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: var(--light-gold);
+    transform: scale(1.05);
+}
+
+/* =========================================================
+2) GALLERY SECTION
+========================================================= */
+#gallery-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 120px 40px 40px 40px; /* تعويض الهيدر */
+    text-align: center;
+}
+
+.artifact-card {
+    background-color: rgba(13,13,13,0.8);
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.artifact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(255,215,0,0.5);
+}
+
+.artifact-img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.artifact-title {
+    font-size: 20px;
+    color: var(--gold);
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+.artifact-button {
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: var(--gold);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.artifact-button:hover {
+    background-color: var(--light-gold);
+    transform: scale(1.05);
+}
+
+/* =========================================================
+3) MODALS
+========================================================= */
+.modal-artifact {
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.85);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 20px;
+}
+
+.modal-artifact .modal-content {
+    background-color: var(--dark);
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+.modal-img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.modal-text {
+    color: var(--light-gold);
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.modal-close-artifact {
+    padding: 10px 20px;
+    font-weight: bold;
+    background-color: var(--gold);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal-close-artifact:hover {
+    background-color: var(--light-gold);
+    transform: scale(1.05);
+}
+
+/* =========================================================
+4) BACKGROUND DECOR
+========================================================= */
+.background {
+    position: fixed;
+    inset: 0;
+    background: url("../img/pattern.png") repeat;
+    opacity: 0.07;
+    z-index: -10;
+}
+
+.decorative-elements {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("../img/hiero.png") center/cover;
+    mix-blend-mode: overlay;
+    opacity: 0.15;
+    z-index: -9;
+}
+
+/* =========================================================
+5) FOOTER
+========================================================= */
+.main-footer-p4 {
+    width: 100%;
+    background-color: #000;
+    padding: 15px;
+    text-align: center;
+    color: var(--gold);
+    font-size: 16px;
+}
+
+#footer-text-p4 {
+    opacity: 0.8;
+}

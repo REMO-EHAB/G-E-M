@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جولة سريعة – كنوز GEM</title>
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link rel="stylesheet" href="../css/tour.css"> 
+    
+    </head>
+
+<body id="quick-tour-body">
+
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" onclick="location.href='tourist.html'">صفحة المغامر</button> 
+        </div>
+    </header>
+
+    <main class="activities-main title-section">
+
+        <section class="activities-hero">
+            <h2 class="child-title">⚡ جولة سريعة: كنوز المتحف في دقائق!</h2>
+            <p class="child-subtext">تعرف على أبرز القطع الأثرية في المتحف المصري الكبير مع شرح بسيط وواضح.</p>
+        </section>
+
+        <section class="activities-grid artifact-tour-grid">
+            
+            <div class="child-card artifact-card">
+                <img src="../img/رمسبس.jpg" alt="تمثال رمسيس الثاني" class="child-img artifact-img">
+                <h3 class="child-card-title">تمثال رمسيس الثاني</h3>
+                <p class="child-card-desc">أضخم تمثال في البهو العظيم، يقف لاستقبال الزوار! دليل على عظمة الدولة الحديثة.</p>
+                <button class="child-btn artifact-info-btn" data-info="ramses">شاهد التفاصيل</button>
+            </div>
+            
+            <div class="child-card artifact-card">
+                <img src="../img/تمثال توت عنخ امون.jpg" alt="كنوز توت عنخ آمون" class="child-img artifact-img">
+                <h3 class="child-card-title">كنوز توت عنخ آمون</h3>
+                <p class="child-card-desc">لأول مرة في التاريخ، ستشاهد المجموعة الكاملة للملك الذهبي في مكان واحد (أكثر من 5000 قطعة!).</p>
+                <button class="child-btn artifact-info-btn" data-info="tut-full-collection">شاهد التفاصيل</button>
+            </div>
+            
+            <div class="child-card artifact-card">
+                <img src="../img/boat.jpg" alt="مراكب الشمس" class="child-img artifact-img">
+                <h3 class="child-card-title">المراكب الشمسية (سفينة خوفو)</h3>
+                <p class="child-card-desc">سفينة خشبية ضخمة كانت مخصصة لرحلة الملك الأبدية مع الشمس في السماء (بمبنى خاص مجاور).</p>
+                <button class="child-btn artifact-info-btn" data-info="solar-boat">شاهد التفاصيل</button>
+            </div>
+
+            <div class="child-card artifact-card">
+                <img src="../img/ramseees.jpg" alt="الدرج العظيم" class="child-img artifact-img">
+                <h3 class="child-card-title">الدرج العظيم</h3>
+                <p class="child-card-desc">ليس قطعة واحدة، بل عرض ضخم لـ 72 قطعة أثرية تقودك إلى قاعات العرض الرئيسية مع إطلالة على الأهرامات.</p>
+                <button class="child-btn artifact-info-btn" data-info="grand-staircase">شاهد التفاصيل</button>
+            </div>
+            
+        </section>
+
+    </main>
+    
+    <div id="info-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="main-footer">
+        <p id="footer-text">© 2025 GEM Project – بوابتك إلى الماضي العظيم</p>
+    </footer>
+
+    <script src="../js/tour.js"></script>
+
+</body>
+
+</html>

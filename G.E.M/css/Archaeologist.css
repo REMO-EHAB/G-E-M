@@ -1,0 +1,337 @@
+/* ================= GLOBAL RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #f5d98b;
+    --light-gold: #ffe9b3;
+    --dark: #0d0d0d;
+    --sand: #c2a67d;
+    --darker-bg: #0c0c0c;
+}
+
+/* ضمان تطبيق الخط على جميع العناصر وخاصة الأزرار */
+body {
+    font-family: "Cairo", sans-serif;
+    background-color: #111;
+    color: var(--gold);
+    direction: rtl;
+    /* لضمان المحاذاة العربية */
+}
+
+button {
+    font-family: "Cairo", sans-serif !important;
+}
+
+/* ================= HEADER ================= */
+.main-header {
+    width: 100%;
+    padding: 15px 35px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+}
+
+.site-title {
+    font-family: 'Papyrus', fantasy;
+    color: gold;
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    margin: 0;
+}
+
+/* Logo + Title */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#hero-logo {
+    width: 65px;
+    height: auto;
+    filter: drop-shadow(0 0 8px rgba(245, 217, 139, 0.4));
+}
+
+.site-title {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* ================= NAV BUTTONS ================= */
+.nav-buttons {
+
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    font-family: "Cairo", sans-serif;
+    padding: 10px 18px;
+    background: rgba(245, 217, 139, 0.15);
+    color: var(--light-gold);
+    border: 1px solid rgba(245, 217, 139, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.nav-btn:hover {
+    background: rgba(245, 217, 139, 0.35);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(245, 217, 139, 0.3);
+}
+
+/* Highlight active page */
+.nav-btn.active {
+    background: var(--gold);
+    color: #000;
+    box-shadow: 0 0 15px rgba(245, 217, 139, 0.6);
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+    padding: 150px 20px 50px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px rgba(245, 217, 139, 0.5);
+}
+
+.hero-section p {
+    font-size: 20px;
+    color: var(--sand);
+}
+
+/* ================= MAIN CONTENT CONTAINER ================= */
+.main-content-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+    text-align: center;
+    color: var(--light-gold);
+}
+
+/* ================= ARTIFACTS GRID (4 Cards in a Row) ================= */
+.artifacts-grid {
+    display: flex;
+    justify-content: space-between;
+    /* توزيع الكروت بالتساوي */
+    gap: 20px;
+    /* المسافة بين الكروت */
+    flex-wrap: nowrap;
+    /* إجبارهم على البقاء في سطر واحد */
+    margin-bottom: 50px;
+}
+
+.artifact-card {
+    background: rgba(13, 13, 13, 0.8);
+    width: 24%;
+    /* العرض ليسمح بـ 4 كروت */
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(245, 217, 139, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.artifact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(245, 217, 139, 0.2);
+    border-color: var(--gold);
+}
+
+.artifact-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.artifact-card h2,
+.artifact-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: var(--gold);
+    min-height: 56px;
+    /* توحيد ارتفاع العناوين */
+    display: flex;
+    align-items: center;
+}
+
+.artifact-card p {
+    font-size: 15px;
+    color: var(--sand);
+    margin-bottom: 25px;
+    flex-grow: 1;
+    /* دفع الزرار لأسفل مهما كان طول النص */
+}
+
+/* ================= BUTTON STYLING (The Fix) ================= */
+.artifact-btn {
+    width: 100%;
+    padding: 12px 10px;
+    background-color: var(--gold);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: flex;
+    /* لضمان توسط النص */
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.artifact-btn:hover {
+    background-color: var(--light-gold);
+    transform: scale(1.02);
+}
+
+/* ================= TOOLS ROW ================= */
+.archaeology-tools-row {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 0;
+    width: 100%;
+}
+
+.tool-icon-item {
+    text-align: center;
+    color: var(--gold);
+    transition: 0.3s ease;
+}
+
+.tool-icon {
+    font-size: 35px;
+    text-shadow: 0 0 10px rgba(245, 217, 139, 0.4);
+}
+
+/* ================= FOOTER ================= */
+.artifacts-footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    background: rgba(0, 0, 0, 0.5);
+    border-top: 1px solid rgba(245, 217, 139, 0.2);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1100px) {
+    .artifacts-grid {
+        flex-wrap: wrap;
+        /* السماح بالنزول لسطرين في الشاشات المتوسطة */
+        justify-content: center;
+    }
+
+    .artifact-card {
+        width: 45%;
+        /* كارتين في كل سطر */
+    }
+}
+
+@media (max-width: 650px) {
+    .artifact-card {
+        width: 100%;
+        /* كارت واحد في الموبايل */
+    }
+
+    .hero-section h1 {
+        font-size: 28px;
+    }
+}
+
+.hidden {
+    display: none !important;
+}
+
+.modal {
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+/* تنسيق المودال (المربع الحواري) */
+.hidden {
+    display: none !important;
+}
+
+.modal {
+    position: fixed;
+    z-index: 10000;
+    /* لضمان الظهور فوق الهيدر */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    border: 2px solid #f5d98b;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 0 20px #f5d98b66;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: #f5d98b;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* زر الحجز داخل المودال */
+.child-btn {
+    transition: all 0.3s ease;
+}
+
+.child-btn:hover {
+    background: #fff !important;
+    transform: scale(1.05);
+}

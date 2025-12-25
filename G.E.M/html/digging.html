@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEM - مهمة التنقيب الميداني</title>
+    <link rel="stylesheet" href="../css/digging.css">
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body id="digging-body">
+
+    <header class="main-header">
+        <div class="header-left">
+            <img id="hero-logo" src="../img/logo.png" alt="GEM Logo">
+        </div>
+        <h1 class="site-title">GEM</h1>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+            <button class="nav-btn active" onclick="location.href='archaeologist.html'">صفحة المغامر</button> 
+        </div>
+    </header>
+
+    <main class="digging-container">
+        <section class="mission-info">
+            <h1>⛏️ مهمة التنقيب الكبرى</h1>
+            <p>حرك الفرشاة فوق الرمال لاكتشاف الأثر المفقود..</p>
+            <div class="progress-container">
+                <p>نسبة الاستخراج: <span id="progress-text">0%</span></p>
+                <div class="progress-bar"><div id="fill" class="fill"></div></div>
+            </div>
+        </section>
+
+        <div class="dig-site" id="dig-site">
+            <img src="../img/tut2.jpg" alt="Artifact" class="hidden-artifact">
+            <canvas id="sand-canvas"></canvas>
+        </div>
+    </main>
+
+    <div id="success-screen" class="modal hidden">
+        <div class="modal-content">
+            <h2>✨ اكتشاف عظيم!</h2>
+            <p>لقد استخرجت القطعة بنجاح. الخطوة التالية هي فحصها في المختبر.</p>
+            <button class="artifact-btn" onclick="location.href='lab.html'">الانتقال للمختبر 🔬</button>
+        </div>
+    </div>
+
+    <script src="../js/digging.js"></script>
+</body>
+</html>

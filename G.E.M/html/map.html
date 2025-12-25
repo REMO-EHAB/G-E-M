@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEM – المخطط التفاعلي للمتحف</title>
+    <link rel="stylesheet" href="../css/map.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../img/logo.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body id="gem-body-p3">
+    <header class="main-header">
+        <img id="hero-logo" src="../img/logo.png" alt="شعار GEM">
+        <h1 class="site-title">GEM</h1>
+            <div class="nav-buttons">
+                <button class="nav-btn" data-game-target="official-booking">
+                    <i class="fas fa-ticket-alt"></i> حجز التذاكر
+                 </button>
+                <button class="nav-btn" onclick="location.href='../index.html'">الرئيسية</button>
+                <button class="nav-btn active" onclick="location.href='str.html'">العودة لاختيار الشخصيات</button>
+            </div>
+    </header>
+
+
+    <section class="map-hero">
+        <div class="map-container">
+            <div class="map-overlay">
+                <h2>المخطط العام للمساحات</h2>
+                <p>استخدم البطاقات أدناه لاستكشاف تفاصيل كل جناح</p>
+            </div>
+            <img class="museum-map" src="../img/map1.jpg" alt="خريطة المتحف المصري الكبير">
+        </div>
+    </section>
+
+    <main id="galleries-container">
+        
+        <div class="gallery-card highlight" onclick="openHall('obelisk')">
+            <div class="card-img-holder">
+                <img src="../img/masla.jpeg" alt="المسلة المعلقة">
+                <span class="hall-number">01</span>
+            </div>
+            <div class="card-info">
+                <h3>المسلة المعلقة</h3>
+                <p>أول ابتكار هندسي لرؤية قاعدة المسلة ونقوشها النادرة من الأسفل.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card" onclick="openHall('atrium')">
+            <div class="card-img-holder">
+                <img src="../img/ramseees.jpg" alt="البهو العظيم">
+                <span class="hall-number">02</span>
+            </div>
+            <div class="card-info">
+                <h3>البهو العظيم (Atrium)</h3>
+                <p>موطن تمثال الملك رمسيس الثاني المهيب، وعمود النصر للملك مرنبتاح.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card highlight" onclick="openHall('staircase')">
+            <div class="card-img-holder">
+                <img src="../img/stairs.webp" alt="الدرج العظيم">
+                <span class="hall-number">03</span>
+            </div>
+            <div class="card-info">
+                <h3>الدرج العظيم</h3>
+                <p>رحلة صعود تاريخية تضم 60 تمثالاً ملكياً ضخماً عبر مستويات مختلفة.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card gold" onclick="openHall('tut')">
+            <div class="card-img-holder">
+                <img src="../img/tut2.jpg" alt="كنوز توت عنخ آمون">
+                <span class="hall-number">04</span>
+            </div>
+            <div class="card-info">
+                <h3>جناح توت عنخ آمون</h3>
+                <p>المجموعة الكاملة للملك الذهبي (أكثر من 5000 قطعة) في مكان واحد لأول مرة.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card" onclick="openHall('main_halls')">
+            <div class="card-img-holder">
+                <img src="../img/halls.jpg" alt="القاعات الرئيسية">
+                <span class="hall-number">05</span>
+            </div>
+            <div class="card-info">
+                <h3>قاعات العرض الدائم</h3>
+                <p>12 قاعة مرتبة تاريخياً من عصور ما قبل الأسرات إلى العصر الروماني.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card" onclick="openHall('boats')">
+            <div class="card-img-holder">
+                <img src="../img/boat.jpg" alt="مركب الشمس">
+                <span class="hall-number">06</span>
+            </div>
+            <div class="card-info">
+                <h3>متحف مراكب الشمس</h3>
+                <p>مبنى خاص يضم مركب الملك خوفو الأولى، أقدم مركب خشبي في التاريخ.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card" onclick="openHall('kids')">
+            <div class="card-img-holder">
+                <img src="../img/kidmus.webp" alt="متحف الطفل">
+                <span class="hall-number">07</span>
+            </div>
+            <div class="card-info">
+                <h3>القسم التفاعلي والطفل</h3>
+                <p>تجربة تعليمية للأطفال تعتمد على الواقع المعزز والأنشطة اليدوية.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="unified-modal" class="modal-window">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeHall()">&times;</span>
+            <div id="modal-loader"></div>
+        </div>
+    </div>
+
+    <footer class="main-footer-p3">
+        <p>© 2025 المتحف المصري الكبير – تجربة رقمية تفاعلية</p>
+    </footer>
+
+    <script src="../js/map.js"></script>
+</body>
+</html>
